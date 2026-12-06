@@ -1,5 +1,5 @@
 {
-  "api_url": "https://5992-171-76-106-126.ngrok-free.app",
+  "api_url": "https://app.arugyl.in",
   "backend": "fastapi-postgres",
   "updated": "2026-12-06T20:15:08.147665+00:00"
 }
