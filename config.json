@@ -1,4 +1,5 @@
 {
-  "api_url": "https://bab3-2401-4900-8fb5-3780-1134-9258-f2c-f616.ngrok-free.app",
-  "updated": "Sat 12/05/2026 13:55:11.67"
+  "api_url": "https://e022-171-76-106-126.ngrok-free.app",
+  "backend": "fastapi-postgres",
+  "updated": "2026-12-06T05:14:19.956382+00:00"
 }
